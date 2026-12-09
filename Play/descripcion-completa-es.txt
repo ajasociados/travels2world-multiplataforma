@@ -1,0 +1,48 @@
+⚠️ AVISO: Travels2World es una app independiente y NO oficial. No representa ni está afiliada a ningún gobierno, oficina de migración, aduana ni otra entidad oficial de ningún país. La información del gobierno que muestra viene de las fuentes oficiales listadas al final. Los trámites se hacen siempre en los sitios oficiales de cada país.
+
+Travels2World es la app para quien viaja al extranjero: toda la información práctica de tu viaje, en un solo lugar y en tu idioma. Elige el país que visitas o deja que la app lo detecte por tu ubicación.
+
+🌍 15 DESTINOS CON INFORMACIÓN OFICIAL
+República Dominicana, Estados Unidos, México, España, Francia, Italia, Reino Unido, Alemania, Portugal, Colombia, Brasil, Argentina, Canadá, Puerto Rico y Cuba: formulario de entrada, moneda, bancos, números de emergencia y enlaces oficiales. Los demás países tienen clima, hora y divisas.
+
+🌤️ CLIMA Y HORA
+Clima y hora del país que visitas, de la ciudad donde estás y de tu ciudad de origen, con pronóstico y diferencia horaria. Aviso si se espera lluvia.
+
+💱 DIVISAS
+Cuánto vale tu moneda en la del destino, con convertidor y tabla rápida, también sin conexión. Bancos, casas de cambio y cajeros cerca de ti.
+
+✈️ MI VIAJE
+Guarda tus vuelos y tu hotel con cuenta regresiva. Abre el sitio oficial del formulario de entrada del destino y guarda la captura del código QR para tenerla sin conexión. Travels2World no llena, envía ni cobra ningún trámite: se hacen en el sitio oficial.
+
+🪪 MIS DATOS Y 🔒 DOCUMENTOS
+Datos personales y contactos de emergencia sin registrarte. Copias de tus documentos (pasaporte, visa, seguro, vacunas) protegidas con huella, rostro o PIN. Escanéalos con la cámara.
+
+🔔 RECORDATORIOS
+Avisos para el formulario de entrada, el check-in, la salida al aeropuerto y el vencimiento de tus documentos.
+
+🌐 IDIOMAS
+Español, inglés, francés, alemán, italiano, portugués y ruso.
+
+Tu información personal se guarda solo en tu dispositivo: Travels2World no tiene servidores propios ni recolecta tus datos.
+
+📚 FUENTES OFICIALES (formulario de entrada de cada destino)
+• República Dominicana — E-Ticket: https://eticket.migracion.gob.do
+• Estados Unidos — ESTA: https://esta.cbp.dhs.gov
+• Puerto Rico — ESTA: https://esta.cbp.dhs.gov
+• México — FMM (Forma Migratoria Múltiple): https://www.inm.gob.mx
+• Canadá — eTA: https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta.html
+• España — EES / ETIAS (Unión Europea): https://travel-europe.europa.eu/ees_en
+• Francia — EES / ETIAS (Unión Europea): https://travel-europe.europa.eu/ees_en
+• Italia — EES / ETIAS (Unión Europea): https://travel-europe.europa.eu/ees_en
+• Alemania — EES / ETIAS (Unión Europea): https://travel-europe.europa.eu/ees_en
+• Portugal — EES / ETIAS (Unión Europea): https://travel-europe.europa.eu/ees_en
+• Reino Unido — ETA (Electronic Travel Authorisation): https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta
+• Colombia — Check-MIG: https://www.migracioncolombia.gov.co
+• Brasil — Vistos (gov.br): https://www.gov.br/pt-br/servicos/obter-visto-para-viajar-ao-brasil
+• Argentina — Migraciones: https://www.argentina.gob.ar/interior/migraciones
+• Cuba — D'Viajeros: https://dviajeros.mitrans.gob.cu
+Cada destino muestra en la app más fuentes oficiales: migración, aduanas, emergencias y banco central.
+Clima: Open-Meteo.com · Tasas de cambio: ExchangeRate-API.
+
+Travels2World no está afiliada a ninguna de estas instituciones.
+Política de privacidad: https://www.ayjasociados.com/travels2world/privacidad.html

@@ -1,0 +1,1875 @@
+[
+ {
+  "code": "DO",
+  "es": "República Dominicana",
+  "en": "Dominican Republic",
+  "currency": "DOP",
+  "tz": "America/Santo_Domingo",
+  "bills": {
+   "es": "Billetes dominicanos: 50, 100, 200, 500, 1000 y 2000 pesos.",
+   "en": "Dominican bills: 50, 100, 200, 500, 1000 and 2000 pesos."
+  },
+  "cities": [
+   {
+    "name": "Santo Domingo",
+    "region": "Distrito Nacional",
+    "lat": 18.4861,
+    "lon": -69.9312
+   },
+   {
+    "name": "Punta Cana",
+    "region": "La Altagracia",
+    "lat": 18.5818,
+    "lon": -68.4043
+   },
+   {
+    "name": "Bávaro",
+    "region": "La Altagracia",
+    "lat": 18.68,
+    "lon": -68.45
+   },
+   {
+    "name": "Santiago de los Caballeros",
+    "region": "Santiago",
+    "lat": 19.4517,
+    "lon": -70.697
+   },
+   {
+    "name": "Puerto Plata",
+    "region": "Puerto Plata",
+    "lat": 19.7934,
+    "lon": -70.6884
+   },
+   {
+    "name": "La Romana",
+    "region": "La Romana",
+    "lat": 18.4273,
+    "lon": -68.9728
+   },
+   {
+    "name": "Bayahíbe",
+    "region": "La Altagracia",
+    "lat": 18.37,
+    "lon": -68.84
+   },
+   {
+    "name": "Samaná",
+    "region": "Samaná",
+    "lat": 19.205,
+    "lon": -69.336
+   },
+   {
+    "name": "Las Terrenas",
+    "region": "Samaná",
+    "lat": 19.311,
+    "lon": -69.542
+   },
+   {
+    "name": "Sosúa",
+    "region": "Puerto Plata",
+    "lat": 19.752,
+    "lon": -70.517
+   },
+   {
+    "name": "Cabarete",
+    "region": "Puerto Plata",
+    "lat": 19.75,
+    "lon": -70.408
+   },
+   {
+    "name": "Boca Chica",
+    "region": "Santo Domingo",
+    "lat": 18.45,
+    "lon": -69.606
+   },
+   {
+    "name": "Juan Dolio",
+    "region": "San Pedro de Macorís",
+    "lat": 18.425,
+    "lon": -69.43
+   },
+   {
+    "name": "Jarabacoa",
+    "region": "La Vega",
+    "lat": 19.116,
+    "lon": -70.637
+   },
+   {
+    "name": "Constanza",
+    "region": "La Vega",
+    "lat": 18.909,
+    "lon": -70.745
+   },
+   {
+    "name": "Barahona",
+    "region": "Barahona",
+    "lat": 18.2085,
+    "lon": -71.1008
+   }
+  ],
+  "airports": [
+   {
+    "code": "SDQ",
+    "name": "Aeropuerto Internacional de Las Américas",
+    "city": "Santo Domingo"
+   },
+   {
+    "code": "PUJ",
+    "name": "Aeropuerto Internacional de Punta Cana",
+    "city": "Punta Cana"
+   },
+   {
+    "code": "STI",
+    "name": "Aeropuerto Internacional del Cibao",
+    "city": "Santiago"
+   },
+   {
+    "code": "POP",
+    "name": "Aeropuerto Internacional Gregorio Luperón",
+    "city": "Puerto Plata"
+   },
+   {
+    "code": "LRM",
+    "name": "Aeropuerto Internacional de La Romana",
+    "city": "La Romana"
+   },
+   {
+    "code": "AZS",
+    "name": "Aeropuerto Internacional Presidente Juan Bosch (El Catey)",
+    "city": "Samaná"
+   },
+   {
+    "code": "JBQ",
+    "name": "Aeropuerto Internacional La Isabela",
+    "city": "Santo Domingo"
+   }
+  ],
+  "emergency": [
+   {
+    "es": "Emergencias (policía, ambulancia, bomberos)",
+    "en": "Emergencies (police, ambulance, fire)",
+    "number": "911"
+   }
+  ],
+  "entry": {
+   "name": "E-Ticket",
+   "url": "https://eticket.migracion.gob.do",
+   "es": "Formulario electrónico obligatorio de Migración, Aduanas y Salud Pública para entrar y salir del país por avión. Es GRATIS: no pagues en sitios que lo cobran.",
+   "en": "Mandatory electronic form of Immigration, Customs and Public Health to enter and leave the country by air. It is FREE: don't pay on websites that charge for it.",
+   "eticket": true
+  },
+  "sources": [
+   {
+    "name": "E-Ticket — Dirección General de Migración",
+    "url": "https://eticket.migracion.gob.do"
+   },
+   {
+    "name": "Dirección General de Migración",
+    "url": "https://migracion.gob.do"
+   },
+   {
+    "name": "Dirección General de Aduanas",
+    "url": "https://www.aduanas.gob.do"
+   },
+   {
+    "name": "Ministerio de Salud Pública",
+    "url": "https://www.msp.gob.do"
+   },
+   {
+    "name": "Sistema Nacional de Emergencias 911",
+    "url": "https://911.gob.do"
+   },
+   {
+    "name": "Politur — Policía de Turismo",
+    "url": "https://politur.gob.do"
+   },
+   {
+    "name": "Banco Central de la República Dominicana",
+    "url": "https://www.bancentral.gov.do"
+   },
+   {
+    "name": "Superintendencia de Bancos",
+    "url": "https://www.sb.gob.do"
+   },
+   {
+    "name": "Ministerio de Turismo",
+    "url": "https://www.mitur.gob.do"
+   }
+  ],
+  "banks": [
+   {
+    "name": "Banreservas",
+    "kind": "bank",
+    "es": "Banco del Estado dominicano. La red de sucursales y cajeros más amplia del país.",
+    "en": "The Dominican state bank. Largest branch and ATM network in the country.",
+    "web": "https://www.banreservas.com",
+    "search": "Banreservas"
+   },
+   {
+    "name": "Banco Popular Dominicano",
+    "kind": "bank",
+    "es": "Uno de los bancos más grandes; muchas sucursales y cajeros en zonas turísticas.",
+    "en": "One of the largest banks; many branches and ATMs in tourist areas.",
+    "web": "https://popularenlinea.com",
+    "search": "Banco Popular Dominicano"
+   },
+   {
+    "name": "Banco BHD",
+    "kind": "bank",
+    "es": "Banco privado con amplia red de sucursales y cajeros.",
+    "en": "Private bank with a wide branch and ATM network.",
+    "web": "https://www.bhd.com.do",
+    "search": "Banco BHD"
+   },
+   {
+    "name": "Scotiabank",
+    "kind": "bank",
+    "es": "Banco internacional con sucursales en las principales ciudades.",
+    "en": "International bank with branches in the main cities.",
+    "web": "https://www.scotiabank.com.do",
+    "search": "Scotiabank"
+   },
+   {
+    "name": "Banco Santa Cruz",
+    "kind": "bank",
+    "es": "Banco privado dominicano.",
+    "en": "Dominican private bank.",
+    "web": "https://www.bsc.com.do",
+    "search": "Banco Santa Cruz"
+   },
+   {
+    "name": "Banesco",
+    "kind": "bank",
+    "es": "Banco privado con sucursales en Santo Domingo, Santiago y otras ciudades.",
+    "en": "Private bank with branches in Santo Domingo, Santiago and other cities.",
+    "web": "https://www.banesco.com.do",
+    "search": "Banesco"
+   },
+   {
+    "name": "Banco Promerica",
+    "kind": "bank",
+    "es": "Banco privado de capital regional.",
+    "en": "Regional private bank.",
+    "web": "https://www.promerica.com.do",
+    "search": "Banco Promerica"
+   },
+   {
+    "name": "Banco Caribe",
+    "kind": "bank",
+    "es": "Banco privado dominicano.",
+    "en": "Dominican private bank.",
+    "web": "https://www.bancocaribe.com.do",
+    "search": "Banco Caribe"
+   },
+   {
+    "name": "Banco BDI",
+    "kind": "bank",
+    "es": "Banco privado dominicano.",
+    "en": "Dominican private bank.",
+    "web": "https://www.bdi.com.do",
+    "search": "Banco BDI"
+   },
+   {
+    "name": "Banco Vimenca",
+    "kind": "bank",
+    "es": "Banco del grupo Vimenca, agente de Western Union en el país: envíos, remesas y cambio.",
+    "en": "Bank of the Vimenca group, Western Union agent in the country: transfers, remittances and exchange.",
+    "web": "https://www.bancovimenca.com",
+    "search": "Vimenca Western Union"
+   },
+   {
+    "name": "Asociación Popular (APAP)",
+    "kind": "bank",
+    "es": "Asociación de ahorros y préstamos con muchas oficinas.",
+    "en": "Savings and loan association with many offices.",
+    "web": "https://www.apap.com.do",
+    "search": "APAP"
+   },
+   {
+    "name": "Asociación Cibao",
+    "kind": "bank",
+    "es": "Asociación de ahorros y préstamos, fuerte en la región norte (Cibao).",
+    "en": "Savings and loan association, strong in the northern (Cibao) region.",
+    "web": "https://www.cibao.com.do",
+    "search": "Asociación Cibao"
+   },
+   {
+    "name": "Caribe Express",
+    "kind": "exchange",
+    "es": "Remesadora y casa de cambio con muchas oficinas en todo el país.",
+    "en": "Remittance and currency exchange company with offices across the country.",
+    "web": "https://www.caribeexpress.com.do",
+    "search": "Caribe Express"
+   },
+   {
+    "name": "Banco Central (BCRD)",
+    "kind": "official",
+    "es": "Publica la tasa oficial del dólar y el euro cada día.",
+    "en": "Publishes the official dollar and euro rate every day.",
+    "web": "https://www.bancentral.gov.do",
+    "search": "Banco Central de la República Dominicana"
+   },
+   {
+    "name": "Superintendencia de Bancos",
+    "kind": "official",
+    "es": "Supervisa a bancos y agentes de cambio. Aquí puedes verificar si una entidad está autorizada.",
+    "en": "Supervises banks and exchange agents. Check here whether a company is authorized.",
+    "web": "https://www.sb.gob.do",
+    "search": "Superintendencia de Bancos"
+   }
+  ]
+ },
+ {
+  "code": "US",
+  "es": "Estados Unidos",
+  "en": "United States",
+  "currency": "USD",
+  "tz": "America/New_York",
+  "cities": [
+   {
+    "name": "Nueva York",
+    "region": "Nueva York",
+    "lat": 40.7128,
+    "lon": -74.006
+   },
+   {
+    "name": "Miami",
+    "region": "Florida",
+    "lat": 25.7617,
+    "lon": -80.1918
+   },
+   {
+    "name": "Orlando",
+    "region": "Florida",
+    "lat": 28.5383,
+    "lon": -81.3792
+   },
+   {
+    "name": "Los Ángeles",
+    "region": "California",
+    "lat": 34.0522,
+    "lon": -118.2437
+   },
+   {
+    "name": "Las Vegas",
+    "region": "Nevada",
+    "lat": 36.1699,
+    "lon": -115.1398
+   },
+   {
+    "name": "San Francisco",
+    "region": "California",
+    "lat": 37.7749,
+    "lon": -122.4194
+   },
+   {
+    "name": "Washington D. C.",
+    "region": "Distrito de Columbia",
+    "lat": 38.9072,
+    "lon": -77.0369
+   },
+   {
+    "name": "Chicago",
+    "region": "Illinois",
+    "lat": 41.8781,
+    "lon": -87.6298
+   }
+  ],
+  "airports": [
+   {
+    "code": "JFK",
+    "name": "John F. Kennedy International Airport",
+    "city": "Nueva York"
+   },
+   {
+    "code": "EWR",
+    "name": "Newark Liberty International Airport",
+    "city": "Newark"
+   },
+   {
+    "code": "MIA",
+    "name": "Miami International Airport",
+    "city": "Miami"
+   },
+   {
+    "code": "MCO",
+    "name": "Orlando International Airport",
+    "city": "Orlando"
+   },
+   {
+    "code": "LAX",
+    "name": "Los Angeles International Airport",
+    "city": "Los Ángeles"
+   },
+   {
+    "code": "ATL",
+    "name": "Hartsfield-Jackson Atlanta International Airport",
+    "city": "Atlanta"
+   }
+  ],
+  "emergency": [
+   {
+    "es": "Emergencias (policía, ambulancia, bomberos)",
+    "en": "Emergencies (police, ambulance, fire)",
+    "number": "911"
+   }
+  ],
+  "entry": {
+   "name": "ESTA",
+   "url": "https://esta.cbp.dhs.gov",
+   "es": "Si tu país está en el Programa de Exención de Visa, necesitas la autorización ESTA antes de volar. Tiene costo: págala solo en el sitio oficial. Si no calificas, necesitas una visa de EE. UU.",
+   "en": "If your country is in the Visa Waiver Program, you need an ESTA authorization before flying. It has a fee: pay it only on the official website. If you don't qualify, you need a US visa."
+  },
+  "sources": [
+   {
+    "name": "ESTA — U.S. Customs and Border Protection",
+    "url": "https://esta.cbp.dhs.gov"
+   },
+   {
+    "name": "U.S. Customs and Border Protection (CBP)",
+    "url": "https://www.cbp.gov"
+   },
+   {
+    "name": "U.S. Department of State — Travel",
+    "url": "https://travel.state.gov"
+   }
+  ],
+  "official": [
+   {
+    "name": "Federal Reserve",
+    "kind": "official",
+    "es": "Banco central de Estados Unidos.",
+    "en": "Central bank of the United States.",
+    "web": "https://www.federalreserve.gov",
+    "search": "Federal Reserve"
+   }
+  ]
+ },
+ {
+  "code": "PR",
+  "es": "Puerto Rico",
+  "en": "Puerto Rico",
+  "currency": "USD",
+  "tz": "America/Puerto_Rico",
+  "cities": [
+   {
+    "name": "San Juan",
+    "region": "San Juan",
+    "lat": 18.4655,
+    "lon": -66.1057
+   },
+   {
+    "name": "Carolina",
+    "region": "Carolina",
+    "lat": 18.3808,
+    "lon": -65.9574
+   },
+   {
+    "name": "Ponce",
+    "region": "Ponce",
+    "lat": 18.0111,
+    "lon": -66.6141
+   },
+   {
+    "name": "Mayagüez",
+    "region": "Mayagüez",
+    "lat": 18.2011,
+    "lon": -67.1396
+   },
+   {
+    "name": "Fajardo",
+    "region": "Fajardo",
+    "lat": 18.3258,
+    "lon": -65.6524
+   },
+   {
+    "name": "Rincón",
+    "region": "Rincón",
+    "lat": 18.3402,
+    "lon": -67.2499
+   }
+  ],
+  "airports": [
+   {
+    "code": "SJU",
+    "name": "Aeropuerto Internacional Luis Muñoz Marín",
+    "city": "San Juan"
+   },
+   {
+    "code": "BQN",
+    "name": "Aeropuerto Rafael Hernández",
+    "city": "Aguadilla"
+   },
+   {
+    "code": "PSE",
+    "name": "Aeropuerto Mercedita",
+    "city": "Ponce"
+   }
+  ],
+  "emergency": [
+   {
+    "es": "Emergencias (policía, ambulancia, bomberos)",
+    "en": "Emergencies (police, ambulance, fire)",
+    "number": "911"
+   }
+  ],
+  "entry": {
+   "name": "ESTA",
+   "url": "https://esta.cbp.dhs.gov",
+   "es": "Puerto Rico sigue las reglas de entrada de Estados Unidos. Si tu país está en el Programa de Exención de Visa, necesitas la autorización ESTA antes de volar. Tiene costo: págala solo en el sitio oficial. Si no calificas, necesitas una visa de EE. UU.",
+   "en": "Puerto Rico follows US entry rules. If your country is in the Visa Waiver Program, you need an ESTA authorization before flying. It has a fee: pay it only on the official website. If you don't qualify, you need a US visa."
+  },
+  "sources": [
+   {
+    "name": "ESTA — U.S. Customs and Border Protection",
+    "url": "https://esta.cbp.dhs.gov"
+   },
+   {
+    "name": "U.S. Customs and Border Protection (CBP)",
+    "url": "https://www.cbp.gov"
+   },
+   {
+    "name": "Gobierno de Puerto Rico",
+    "url": "https://www.pr.gov"
+   }
+  ]
+ },
+ {
+  "code": "MX",
+  "es": "México",
+  "en": "Mexico",
+  "currency": "MXN",
+  "tz": "America/Mexico_City",
+  "cities": [
+   {
+    "name": "Ciudad de México",
+    "region": "CDMX",
+    "lat": 19.4326,
+    "lon": -99.1332
+   },
+   {
+    "name": "Cancún",
+    "region": "Quintana Roo",
+    "lat": 21.1619,
+    "lon": -86.8515
+   },
+   {
+    "name": "Playa del Carmen",
+    "region": "Quintana Roo",
+    "lat": 20.6296,
+    "lon": -87.0739
+   },
+   {
+    "name": "Tulum",
+    "region": "Quintana Roo",
+    "lat": 20.2114,
+    "lon": -87.4654
+   },
+   {
+    "name": "Guadalajara",
+    "region": "Jalisco",
+    "lat": 20.6597,
+    "lon": -103.3496
+   },
+   {
+    "name": "Puerto Vallarta",
+    "region": "Jalisco",
+    "lat": 20.6534,
+    "lon": -105.2253
+   },
+   {
+    "name": "Los Cabos",
+    "region": "Baja California Sur",
+    "lat": 22.8905,
+    "lon": -109.9167
+   },
+   {
+    "name": "Oaxaca",
+    "region": "Oaxaca",
+    "lat": 17.0732,
+    "lon": -96.7266
+   }
+  ],
+  "airports": [
+   {
+    "code": "MEX",
+    "name": "Aeropuerto Internacional de la Ciudad de México",
+    "city": "Ciudad de México"
+   },
+   {
+    "code": "CUN",
+    "name": "Aeropuerto Internacional de Cancún",
+    "city": "Cancún"
+   },
+   {
+    "code": "GDL",
+    "name": "Aeropuerto Internacional de Guadalajara",
+    "city": "Guadalajara"
+   },
+   {
+    "code": "SJD",
+    "name": "Aeropuerto Internacional de Los Cabos",
+    "city": "Los Cabos"
+   },
+   {
+    "code": "PVR",
+    "name": "Aeropuerto Internacional de Puerto Vallarta",
+    "city": "Puerto Vallarta"
+   }
+  ],
+  "emergency": [
+   {
+    "es": "Emergencias (policía, ambulancia, bomberos)",
+    "en": "Emergencies (police, ambulance, fire)",
+    "number": "911"
+   },
+   {
+    "es": "Ángeles Verdes (asistencia al turista)",
+    "en": "Green Angels (tourist assistance)",
+    "number": "078"
+   }
+  ],
+  "entry": {
+   "name": "FMM (Forma Migratoria Múltiple)",
+   "url": "https://www.inm.gob.mx",
+   "es": "Por avión, la Forma Migratoria Múltiple es digital: el oficial de Migración registra tu entrada y luego puedes descargar tu FMM digital. Por tierra, se llena en línea. Algunas nacionalidades necesitan visa mexicana.",
+   "en": "By air, the Multiple Migration Form is digital: the immigration officer records your entry and you can then download your digital FMM. By land, you fill it in online. Some nationalities need a Mexican visa."
+  },
+  "sources": [
+   {
+    "name": "Instituto Nacional de Migración (INM)",
+    "url": "https://www.inm.gob.mx"
+   },
+   {
+    "name": "Secretaría de Turismo",
+    "url": "https://www.gob.mx/sectur"
+   },
+   {
+    "name": "Emergencias 911",
+    "url": "https://www.gob.mx/911"
+   },
+   {
+    "name": "Banco de México",
+    "url": "https://www.banxico.org.mx"
+   }
+  ],
+  "official": [
+   {
+    "name": "Banco de México (Banxico)",
+    "kind": "official",
+    "es": "Banco central de México: publica el tipo de cambio oficial.",
+    "en": "Central bank of Mexico: publishes the official exchange rate.",
+    "web": "https://www.banxico.org.mx",
+    "search": "Banco de México"
+   }
+  ]
+ },
+ {
+  "code": "CA",
+  "es": "Canadá",
+  "en": "Canada",
+  "currency": "CAD",
+  "tz": "America/Toronto",
+  "cities": [
+   {
+    "name": "Toronto",
+    "region": "Ontario",
+    "lat": 43.6532,
+    "lon": -79.3832
+   },
+   {
+    "name": "Montreal",
+    "region": "Quebec",
+    "lat": 45.5019,
+    "lon": -73.5674
+   },
+   {
+    "name": "Vancouver",
+    "region": "Columbia Británica",
+    "lat": 49.2827,
+    "lon": -123.1207
+   },
+   {
+    "name": "Ottawa",
+    "region": "Ontario",
+    "lat": 45.4215,
+    "lon": -75.6972
+   },
+   {
+    "name": "Quebec",
+    "region": "Quebec",
+    "lat": 46.8139,
+    "lon": -71.208
+   },
+   {
+    "name": "Calgary",
+    "region": "Alberta",
+    "lat": 51.0447,
+    "lon": -114.0719
+   }
+  ],
+  "airports": [
+   {
+    "code": "YYZ",
+    "name": "Toronto Pearson International Airport",
+    "city": "Toronto"
+   },
+   {
+    "code": "YUL",
+    "name": "Montréal-Trudeau International Airport",
+    "city": "Montreal"
+   },
+   {
+    "code": "YVR",
+    "name": "Vancouver International Airport",
+    "city": "Vancouver"
+   },
+   {
+    "code": "YYC",
+    "name": "Calgary International Airport",
+    "city": "Calgary"
+   }
+  ],
+  "emergency": [
+   {
+    "es": "Emergencias (policía, ambulancia, bomberos)",
+    "en": "Emergencies (police, ambulance, fire)",
+    "number": "911"
+   }
+  ],
+  "entry": {
+   "name": "eTA",
+   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta.html",
+   "es": "Si llegas por avión y tu país no necesita visa, debes tener la eTA antes de volar (los ciudadanos de EE. UU. no la necesitan). Tiene costo: págala solo en el sitio oficial del Gobierno de Canadá.",
+   "en": "If you arrive by air and your country doesn't need a visa, you must have an eTA before flying (US citizens don't need one). It has a fee: pay it only on the official Government of Canada website."
+  },
+  "sources": [
+   {
+    "name": "eTA — Immigration, Refugees and Citizenship Canada",
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta.html"
+   },
+   {
+    "name": "Canada Border Services Agency (CBSA)",
+    "url": "https://www.cbsa-asfc.gc.ca"
+   },
+   {
+    "name": "Bank of Canada",
+    "url": "https://www.bankofcanada.ca"
+   }
+  ],
+  "official": [
+   {
+    "name": "Bank of Canada",
+    "kind": "official",
+    "es": "Banco central de Canadá: publica los tipos de cambio diarios.",
+    "en": "Central bank of Canada: publishes daily exchange rates.",
+    "web": "https://www.bankofcanada.ca",
+    "search": "Bank of Canada"
+   }
+  ]
+ },
+ {
+  "code": "ES",
+  "es": "España",
+  "en": "Spain",
+  "currency": "EUR",
+  "tz": "Europe/Madrid",
+  "cities": [
+   {
+    "name": "Madrid",
+    "region": "Madrid",
+    "lat": 40.4168,
+    "lon": -3.7038
+   },
+   {
+    "name": "Barcelona",
+    "region": "Cataluña",
+    "lat": 41.3874,
+    "lon": 2.1686
+   },
+   {
+    "name": "Sevilla",
+    "region": "Andalucía",
+    "lat": 37.3891,
+    "lon": -5.9845
+   },
+   {
+    "name": "Valencia",
+    "region": "Comunidad Valenciana",
+    "lat": 39.4699,
+    "lon": -0.3763
+   },
+   {
+    "name": "Málaga",
+    "region": "Andalucía",
+    "lat": 36.7213,
+    "lon": -4.4214
+   },
+   {
+    "name": "Palma",
+    "region": "Islas Baleares",
+    "lat": 39.5696,
+    "lon": 2.6502
+   },
+   {
+    "name": "Santa Cruz de Tenerife",
+    "region": "Canarias",
+    "lat": 28.4636,
+    "lon": -16.2518
+   }
+  ],
+  "airports": [
+   {
+    "code": "MAD",
+    "name": "Aeropuerto Adolfo Suárez Madrid-Barajas",
+    "city": "Madrid"
+   },
+   {
+    "code": "BCN",
+    "name": "Aeropuerto Josep Tarradellas Barcelona-El Prat",
+    "city": "Barcelona"
+   },
+   {
+    "code": "AGP",
+    "name": "Aeropuerto de Málaga-Costa del Sol",
+    "city": "Málaga"
+   },
+   {
+    "code": "PMI",
+    "name": "Aeropuerto de Palma de Mallorca",
+    "city": "Palma"
+   }
+  ],
+  "emergency": [
+   {
+    "es": "Emergencias (policía, ambulancia, bomberos)",
+    "en": "Emergencies (police, ambulance, fire)",
+    "number": "112"
+   }
+  ],
+  "entry": {
+   "name": "EES / ETIAS (Unión Europea)",
+   "url": "https://travel-europe.europa.eu/ees_en",
+   "es": "Al llegar, el Sistema de Entradas y Salidas (EES) registra en la frontera tu pasaporte, huellas y foto. La autorización ETIAS todavía no ha empezado: revisa la fecha en el sitio oficial de la UE. Algunas nacionalidades necesitan visa Schengen.",
+   "en": "On arrival, the Entry/Exit System (EES) records your passport, fingerprints and photo at the border. The ETIAS authorization has not started yet: check the date on the official EU website. Some nationalities need a Schengen visa."
+  },
+  "sources": [
+   {
+    "name": "EES y ETIAS — Unión Europea",
+    "url": "https://travel-europe.europa.eu/ees_en"
+   },
+   {
+    "name": "Policía Nacional",
+    "url": "https://www.policia.es"
+   },
+   {
+    "name": "Banco de España",
+    "url": "https://www.bde.es"
+   },
+   {
+    "name": "Banco Central Europeo",
+    "url": "https://www.ecb.europa.eu"
+   }
+  ],
+  "official": [
+   {
+    "name": "Banco de España",
+    "kind": "official",
+    "es": "Banco central de España.",
+    "en": "Central bank of Spain.",
+    "web": "https://www.bde.es",
+    "search": "Banco de España"
+   }
+  ]
+ },
+ {
+  "code": "FR",
+  "es": "Francia",
+  "en": "France",
+  "currency": "EUR",
+  "tz": "Europe/Paris",
+  "cities": [
+   {
+    "name": "París",
+    "region": "Île-de-France",
+    "lat": 48.8566,
+    "lon": 2.3522
+   },
+   {
+    "name": "Niza",
+    "region": "Provenza-Alpes-Costa Azul",
+    "lat": 43.7102,
+    "lon": 7.262
+   },
+   {
+    "name": "Lyon",
+    "region": "Auvernia-Ródano-Alpes",
+    "lat": 45.764,
+    "lon": 4.8357
+   },
+   {
+    "name": "Marsella",
+    "region": "Provenza-Alpes-Costa Azul",
+    "lat": 43.2965,
+    "lon": 5.3698
+   },
+   {
+    "name": "Burdeos",
+    "region": "Nueva Aquitania",
+    "lat": 44.8378,
+    "lon": -0.5792
+   },
+   {
+    "name": "Estrasburgo",
+    "region": "Gran Este",
+    "lat": 48.5734,
+    "lon": 7.7521
+   }
+  ],
+  "airports": [
+   {
+    "code": "CDG",
+    "name": "Aéroport Paris-Charles de Gaulle",
+    "city": "París"
+   },
+   {
+    "code": "ORY",
+    "name": "Aéroport de Paris-Orly",
+    "city": "París"
+   },
+   {
+    "code": "NCE",
+    "name": "Aéroport Nice Côte d'Azur",
+    "city": "Niza"
+   },
+   {
+    "code": "LYS",
+    "name": "Aéroport Lyon-Saint Exupéry",
+    "city": "Lyon"
+   }
+  ],
+  "emergency": [
+   {
+    "es": "Emergencias (policía, ambulancia, bomberos)",
+    "en": "Emergencies (police, ambulance, fire)",
+    "number": "112"
+   }
+  ],
+  "entry": {
+   "name": "EES / ETIAS (Unión Europea)",
+   "url": "https://travel-europe.europa.eu/ees_en",
+   "es": "Al llegar, el Sistema de Entradas y Salidas (EES) registra en la frontera tu pasaporte, huellas y foto. La autorización ETIAS todavía no ha empezado: revisa la fecha en el sitio oficial de la UE. Algunas nacionalidades necesitan visa Schengen.",
+   "en": "On arrival, the Entry/Exit System (EES) records your passport, fingerprints and photo at the border. The ETIAS authorization has not started yet: check the date on the official EU website. Some nationalities need a Schengen visa."
+  },
+  "sources": [
+   {
+    "name": "EES y ETIAS — Unión Europea",
+    "url": "https://travel-europe.europa.eu/ees_en"
+   },
+   {
+    "name": "France-Visas",
+    "url": "https://france-visas.gouv.fr"
+   },
+   {
+    "name": "Banque de France",
+    "url": "https://www.banque-france.fr"
+   },
+   {
+    "name": "Banco Central Europeo",
+    "url": "https://www.ecb.europa.eu"
+   }
+  ],
+  "official": [
+   {
+    "name": "Banque de France",
+    "kind": "official",
+    "es": "Banco central de Francia.",
+    "en": "Central bank of France.",
+    "web": "https://www.banque-france.fr",
+    "search": "Banque de France"
+   }
+  ]
+ },
+ {
+  "code": "IT",
+  "es": "Italia",
+  "en": "Italy",
+  "currency": "EUR",
+  "tz": "Europe/Rome",
+  "cities": [
+   {
+    "name": "Roma",
+    "region": "Lacio",
+    "lat": 41.9028,
+    "lon": 12.4964
+   },
+   {
+    "name": "Milán",
+    "region": "Lombardía",
+    "lat": 45.4642,
+    "lon": 9.19
+   },
+   {
+    "name": "Venecia",
+    "region": "Véneto",
+    "lat": 45.4408,
+    "lon": 12.3155
+   },
+   {
+    "name": "Florencia",
+    "region": "Toscana",
+    "lat": 43.7696,
+    "lon": 11.2558
+   },
+   {
+    "name": "Nápoles",
+    "region": "Campania",
+    "lat": 40.8518,
+    "lon": 14.2681
+   },
+   {
+    "name": "Palermo",
+    "region": "Sicilia",
+    "lat": 38.1157,
+    "lon": 13.3615
+   }
+  ],
+  "airports": [
+   {
+    "code": "FCO",
+    "name": "Aeroporto di Roma-Fiumicino",
+    "city": "Roma"
+   },
+   {
+    "code": "MXP",
+    "name": "Aeroporto di Milano Malpensa",
+    "city": "Milán"
+   },
+   {
+    "code": "VCE",
+    "name": "Aeroporto di Venezia Marco Polo",
+    "city": "Venecia"
+   },
+   {
+    "code": "NAP",
+    "name": "Aeroporto di Napoli-Capodichino",
+    "city": "Nápoles"
+   }
+  ],
+  "emergency": [
+   {
+    "es": "Emergencias (policía, ambulancia, bomberos)",
+    "en": "Emergencies (police, ambulance, fire)",
+    "number": "112"
+   }
+  ],
+  "entry": {
+   "name": "EES / ETIAS (Unión Europea)",
+   "url": "https://travel-europe.europa.eu/ees_en",
+   "es": "Al llegar, el Sistema de Entradas y Salidas (EES) registra en la frontera tu pasaporte, huellas y foto. La autorización ETIAS todavía no ha empezado: revisa la fecha en el sitio oficial de la UE. Algunas nacionalidades necesitan visa Schengen.",
+   "en": "On arrival, the Entry/Exit System (EES) records your passport, fingerprints and photo at the border. The ETIAS authorization has not started yet: check the date on the official EU website. Some nationalities need a Schengen visa."
+  },
+  "sources": [
+   {
+    "name": "EES y ETIAS — Unión Europea",
+    "url": "https://travel-europe.europa.eu/ees_en"
+   },
+   {
+    "name": "Polizia di Stato",
+    "url": "https://www.poliziadistato.it"
+   },
+   {
+    "name": "Banca d'Italia",
+    "url": "https://www.bancaditalia.it"
+   },
+   {
+    "name": "Banco Central Europeo",
+    "url": "https://www.ecb.europa.eu"
+   }
+  ],
+  "official": [
+   {
+    "name": "Banca d'Italia",
+    "kind": "official",
+    "es": "Banco central de Italia.",
+    "en": "Central bank of Italy.",
+    "web": "https://www.bancaditalia.it",
+    "search": "Banca d'Italia"
+   }
+  ]
+ },
+ {
+  "code": "DE",
+  "es": "Alemania",
+  "en": "Germany",
+  "currency": "EUR",
+  "tz": "Europe/Berlin",
+  "cities": [
+   {
+    "name": "Berlín",
+    "region": "Berlín",
+    "lat": 52.52,
+    "lon": 13.405
+   },
+   {
+    "name": "Múnich",
+    "region": "Baviera",
+    "lat": 48.1351,
+    "lon": 11.582
+   },
+   {
+    "name": "Fráncfort",
+    "region": "Hesse",
+    "lat": 50.1109,
+    "lon": 8.6821
+   },
+   {
+    "name": "Hamburgo",
+    "region": "Hamburgo",
+    "lat": 53.5511,
+    "lon": 9.9937
+   },
+   {
+    "name": "Colonia",
+    "region": "Renania del Norte-Westfalia",
+    "lat": 50.9375,
+    "lon": 6.9603
+   }
+  ],
+  "airports": [
+   {
+    "code": "FRA",
+    "name": "Flughafen Frankfurt am Main",
+    "city": "Fráncfort"
+   },
+   {
+    "code": "MUC",
+    "name": "Flughafen München",
+    "city": "Múnich"
+   },
+   {
+    "code": "BER",
+    "name": "Flughafen Berlin Brandenburg",
+    "city": "Berlín"
+   },
+   {
+    "code": "HAM",
+    "name": "Flughafen Hamburg",
+    "city": "Hamburgo"
+   }
+  ],
+  "emergency": [
+   {
+    "es": "Emergencias (policía, ambulancia, bomberos)",
+    "en": "Emergencies (police, ambulance, fire)",
+    "number": "112"
+   },
+   {
+    "es": "Policía",
+    "en": "Police",
+    "number": "110"
+   }
+  ],
+  "entry": {
+   "name": "EES / ETIAS (Unión Europea)",
+   "url": "https://travel-europe.europa.eu/ees_en",
+   "es": "Al llegar, el Sistema de Entradas y Salidas (EES) registra en la frontera tu pasaporte, huellas y foto. La autorización ETIAS todavía no ha empezado: revisa la fecha en el sitio oficial de la UE. Algunas nacionalidades necesitan visa Schengen.",
+   "en": "On arrival, the Entry/Exit System (EES) records your passport, fingerprints and photo at the border. The ETIAS authorization has not started yet: check the date on the official EU website. Some nationalities need a Schengen visa."
+  },
+  "sources": [
+   {
+    "name": "EES y ETIAS — Unión Europea",
+    "url": "https://travel-europe.europa.eu/ees_en"
+   },
+   {
+    "name": "Bundespolizei",
+    "url": "https://www.bundespolizei.de"
+   },
+   {
+    "name": "Deutsche Bundesbank",
+    "url": "https://www.bundesbank.de"
+   },
+   {
+    "name": "Banco Central Europeo",
+    "url": "https://www.ecb.europa.eu"
+   }
+  ],
+  "official": [
+   {
+    "name": "Deutsche Bundesbank",
+    "kind": "official",
+    "es": "Banco central de Alemania.",
+    "en": "Central bank of Germany.",
+    "web": "https://www.bundesbank.de",
+    "search": "Deutsche Bundesbank"
+   }
+  ]
+ },
+ {
+  "code": "PT",
+  "es": "Portugal",
+  "en": "Portugal",
+  "currency": "EUR",
+  "tz": "Europe/Lisbon",
+  "cities": [
+   {
+    "name": "Lisboa",
+    "region": "Lisboa",
+    "lat": 38.7223,
+    "lon": -9.1393
+   },
+   {
+    "name": "Oporto",
+    "region": "Norte",
+    "lat": 41.1579,
+    "lon": -8.6291
+   },
+   {
+    "name": "Faro",
+    "region": "Algarve",
+    "lat": 37.0194,
+    "lon": -7.9322
+   },
+   {
+    "name": "Funchal",
+    "region": "Madeira",
+    "lat": 32.6669,
+    "lon": -16.9241
+   },
+   {
+    "name": "Coímbra",
+    "region": "Centro",
+    "lat": 40.2033,
+    "lon": -8.4103
+   }
+  ],
+  "airports": [
+   {
+    "code": "LIS",
+    "name": "Aeroporto Humberto Delgado",
+    "city": "Lisboa"
+   },
+   {
+    "code": "OPO",
+    "name": "Aeroporto Francisco Sá Carneiro",
+    "city": "Oporto"
+   },
+   {
+    "code": "FAO",
+    "name": "Aeroporto de Faro",
+    "city": "Faro"
+   },
+   {
+    "code": "FNC",
+    "name": "Aeroporto da Madeira",
+    "city": "Funchal"
+   }
+  ],
+  "emergency": [
+   {
+    "es": "Emergencias (policía, ambulancia, bomberos)",
+    "en": "Emergencies (police, ambulance, fire)",
+    "number": "112"
+   }
+  ],
+  "entry": {
+   "name": "EES / ETIAS (Unión Europea)",
+   "url": "https://travel-europe.europa.eu/ees_en",
+   "es": "Al llegar, el Sistema de Entradas y Salidas (EES) registra en la frontera tu pasaporte, huellas y foto. La autorización ETIAS todavía no ha empezado: revisa la fecha en el sitio oficial de la UE. Algunas nacionalidades necesitan visa Schengen.",
+   "en": "On arrival, the Entry/Exit System (EES) records your passport, fingerprints and photo at the border. The ETIAS authorization has not started yet: check the date on the official EU website. Some nationalities need a Schengen visa."
+  },
+  "sources": [
+   {
+    "name": "EES y ETIAS — Unión Europea",
+    "url": "https://travel-europe.europa.eu/ees_en"
+   },
+   {
+    "name": "AIMA — Agência para a Integração, Migrações e Asilo",
+    "url": "https://aima.gov.pt"
+   },
+   {
+    "name": "Banco de Portugal",
+    "url": "https://www.bportugal.pt"
+   },
+   {
+    "name": "Banco Central Europeo",
+    "url": "https://www.ecb.europa.eu"
+   }
+  ],
+  "official": [
+   {
+    "name": "Banco de Portugal",
+    "kind": "official",
+    "es": "Banco central de Portugal.",
+    "en": "Central bank of Portugal.",
+    "web": "https://www.bportugal.pt",
+    "search": "Banco de Portugal"
+   }
+  ]
+ },
+ {
+  "code": "GB",
+  "es": "Reino Unido",
+  "en": "United Kingdom",
+  "currency": "GBP",
+  "tz": "Europe/London",
+  "cities": [
+   {
+    "name": "Londres",
+    "region": "Inglaterra",
+    "lat": 51.5074,
+    "lon": -0.1278
+   },
+   {
+    "name": "Edimburgo",
+    "region": "Escocia",
+    "lat": 55.9533,
+    "lon": -3.1883
+   },
+   {
+    "name": "Mánchester",
+    "region": "Inglaterra",
+    "lat": 53.4808,
+    "lon": -2.2426
+   },
+   {
+    "name": "Liverpool",
+    "region": "Inglaterra",
+    "lat": 53.4084,
+    "lon": -2.9916
+   },
+   {
+    "name": "Oxford",
+    "region": "Inglaterra",
+    "lat": 51.752,
+    "lon": -1.2577
+   },
+   {
+    "name": "Bath",
+    "region": "Inglaterra",
+    "lat": 51.3811,
+    "lon": -2.359
+   }
+  ],
+  "airports": [
+   {
+    "code": "LHR",
+    "name": "London Heathrow Airport",
+    "city": "Londres"
+   },
+   {
+    "code": "LGW",
+    "name": "London Gatwick Airport",
+    "city": "Londres"
+   },
+   {
+    "code": "MAN",
+    "name": "Manchester Airport",
+    "city": "Mánchester"
+   },
+   {
+    "code": "EDI",
+    "name": "Edinburgh Airport",
+    "city": "Edimburgo"
+   }
+  ],
+  "emergency": [
+   {
+    "es": "Emergencias (policía, ambulancia, bomberos)",
+    "en": "Emergencies (police, ambulance, fire)",
+    "number": "999"
+   },
+   {
+    "es": "Emergencias (también funciona)",
+    "en": "Emergencies (also works)",
+    "number": "112"
+   }
+  ],
+  "entry": {
+   "name": "ETA (Electronic Travel Authorisation)",
+   "url": "https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta",
+   "es": "Si no necesitas visa, debes tener una ETA antes de viajar (obligatoria desde 2026, también para niños). Tiene costo: pídela solo en GOV.UK o en la app oficial UK ETA.",
+   "en": "If you don't need a visa, you must have an ETA before traveling (mandatory since 2026, children included). It has a fee: apply only on GOV.UK or the official UK ETA app."
+  },
+  "sources": [
+   {
+    "name": "ETA — GOV.UK",
+    "url": "https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta"
+   },
+   {
+    "name": "Check if you need a UK visa — GOV.UK",
+    "url": "https://www.gov.uk/check-uk-visa"
+   },
+   {
+    "name": "Bank of England",
+    "url": "https://www.bankofengland.co.uk"
+   }
+  ],
+  "official": [
+   {
+    "name": "Bank of England",
+    "kind": "official",
+    "es": "Banco central del Reino Unido.",
+    "en": "Central bank of the United Kingdom.",
+    "web": "https://www.bankofengland.co.uk",
+    "search": "Bank of England"
+   }
+  ]
+ },
+ {
+  "code": "CO",
+  "es": "Colombia",
+  "en": "Colombia",
+  "currency": "COP",
+  "tz": "America/Bogota",
+  "cities": [
+   {
+    "name": "Bogotá",
+    "region": "Cundinamarca",
+    "lat": 4.711,
+    "lon": -74.0721
+   },
+   {
+    "name": "Medellín",
+    "region": "Antioquia",
+    "lat": 6.2442,
+    "lon": -75.5812
+   },
+   {
+    "name": "Cartagena",
+    "region": "Bolívar",
+    "lat": 10.391,
+    "lon": -75.4794
+   },
+   {
+    "name": "Cali",
+    "region": "Valle del Cauca",
+    "lat": 3.4516,
+    "lon": -76.532
+   },
+   {
+    "name": "Santa Marta",
+    "region": "Magdalena",
+    "lat": 11.2408,
+    "lon": -74.199
+   },
+   {
+    "name": "San Andrés",
+    "region": "San Andrés",
+    "lat": 12.5847,
+    "lon": -81.7006
+   }
+  ],
+  "airports": [
+   {
+    "code": "BOG",
+    "name": "Aeropuerto Internacional El Dorado",
+    "city": "Bogotá"
+   },
+   {
+    "code": "MDE",
+    "name": "Aeropuerto Internacional José María Córdova",
+    "city": "Medellín"
+   },
+   {
+    "code": "CTG",
+    "name": "Aeropuerto Internacional Rafael Núñez",
+    "city": "Cartagena"
+   },
+   {
+    "code": "CLO",
+    "name": "Aeropuerto Internacional Alfonso Bonilla Aragón",
+    "city": "Cali"
+   }
+  ],
+  "emergency": [
+   {
+    "es": "Emergencias (policía, ambulancia, bomberos)",
+    "en": "Emergencies (police, ambulance, fire)",
+    "number": "123"
+   }
+  ],
+  "entry": {
+   "name": "Check-MIG",
+   "url": "https://www.migracioncolombia.gov.co",
+   "es": "Check-MIG es el formulario gratuito de Migración Colombia. Llénalo en línea antes de viajar: agiliza el control y algunas aerolíneas lo piden. Algunas nacionalidades necesitan visa.",
+   "en": "Check-MIG is Migración Colombia's free form. Fill it in online before traveling: it speeds up the border check and some airlines ask for it. Some nationalities need a visa."
+  },
+  "sources": [
+   {
+    "name": "Migración Colombia",
+    "url": "https://www.migracioncolombia.gov.co"
+   },
+   {
+    "name": "Banco de la República",
+    "url": "https://www.banrep.gov.co"
+   },
+   {
+    "name": "Ministerio de Comercio, Industria y Turismo",
+    "url": "https://www.mincit.gov.co"
+   }
+  ],
+  "official": [
+   {
+    "name": "Banco de la República",
+    "kind": "official",
+    "es": "Banco central de Colombia: publica la tasa representativa del mercado (TRM).",
+    "en": "Central bank of Colombia: publishes the official market rate (TRM).",
+    "web": "https://www.banrep.gov.co",
+    "search": "Banco de la República"
+   }
+  ]
+ },
+ {
+  "code": "BR",
+  "es": "Brasil",
+  "en": "Brazil",
+  "currency": "BRL",
+  "tz": "America/Sao_Paulo",
+  "cities": [
+   {
+    "name": "Río de Janeiro",
+    "region": "Río de Janeiro",
+    "lat": -22.9068,
+    "lon": -43.1729
+   },
+   {
+    "name": "São Paulo",
+    "region": "São Paulo",
+    "lat": -23.5505,
+    "lon": -46.6333
+   },
+   {
+    "name": "Salvador",
+    "region": "Bahía",
+    "lat": -12.9777,
+    "lon": -38.5016
+   },
+   {
+    "name": "Florianópolis",
+    "region": "Santa Catarina",
+    "lat": -27.5954,
+    "lon": -48.548
+   },
+   {
+    "name": "Foz do Iguaçu",
+    "region": "Paraná",
+    "lat": -25.5469,
+    "lon": -54.5882
+   },
+   {
+    "name": "Recife",
+    "region": "Pernambuco",
+    "lat": -8.0476,
+    "lon": -34.877
+   }
+  ],
+  "airports": [
+   {
+    "code": "GRU",
+    "name": "Aeroporto Internacional de São Paulo/Guarulhos",
+    "city": "São Paulo"
+   },
+   {
+    "code": "GIG",
+    "name": "Aeroporto Internacional do Rio de Janeiro/Galeão",
+    "city": "Río de Janeiro"
+   },
+   {
+    "code": "SSA",
+    "name": "Aeroporto Internacional de Salvador",
+    "city": "Salvador"
+   },
+   {
+    "code": "FLN",
+    "name": "Aeroporto Internacional de Florianópolis",
+    "city": "Florianópolis"
+   }
+  ],
+  "emergency": [
+   {
+    "es": "Policía",
+    "en": "Police",
+    "number": "190"
+   },
+   {
+    "es": "Ambulancia",
+    "en": "Ambulance",
+    "number": "192"
+   },
+   {
+    "es": "Bomberos",
+    "en": "Fire department",
+    "number": "193"
+   }
+  ],
+  "entry": {
+   "name": "Vistos (gov.br)",
+   "url": "https://www.gov.br/pt-br/servicos/obter-visto-para-viajar-ao-brasil",
+   "es": "Los ciudadanos de EE. UU., Canadá y Australia necesitan e-Visa (desde abril de 2025). Muchas otras nacionalidades entran sin visa. Revisa tu caso en el sitio oficial del Gobierno de Brasil antes de viajar; desde allí te lleva al formulario autorizado del e-Visa.",
+   "en": "Citizens of the US, Canada and Australia need an e-Visa (since April 2025). Many other nationalities enter without a visa. Check your case on the Government of Brazil's official website before traveling; it links to the authorized e-Visa form."
+  },
+  "sources": [
+   {
+    "name": "Vistos — Governo do Brasil (gov.br)",
+    "url": "https://www.gov.br/pt-br/servicos/obter-visto-para-viajar-ao-brasil"
+   },
+   {
+    "name": "e-Visa — Itamaraty (Ministério das Relações Exteriores)",
+    "url": "https://www.gov.br/mre/pt-br/consulado-sao-francisco/electronic-visitor-visa-e-visa"
+   },
+   {
+    "name": "Polícia Federal",
+    "url": "https://www.gov.br/pf"
+   },
+   {
+    "name": "Banco Central do Brasil",
+    "url": "https://www.bcb.gov.br"
+   },
+   {
+    "name": "Ministério do Turismo",
+    "url": "https://www.gov.br/turismo"
+   }
+  ],
+  "official": [
+   {
+    "name": "Banco Central do Brasil",
+    "kind": "official",
+    "es": "Banco central de Brasil: publica las cotizaciones oficiales.",
+    "en": "Central bank of Brazil: publishes the official rates.",
+    "web": "https://www.bcb.gov.br",
+    "search": "Banco Central do Brasil"
+   }
+  ]
+ },
+ {
+  "code": "AR",
+  "es": "Argentina",
+  "en": "Argentina",
+  "currency": "ARS",
+  "tz": "America/Argentina/Buenos_Aires",
+  "cities": [
+   {
+    "name": "Buenos Aires",
+    "region": "CABA",
+    "lat": -34.6037,
+    "lon": -58.3816
+   },
+   {
+    "name": "Mendoza",
+    "region": "Mendoza",
+    "lat": -32.8895,
+    "lon": -68.8458
+   },
+   {
+    "name": "Bariloche",
+    "region": "Río Negro",
+    "lat": -41.1335,
+    "lon": -71.3103
+   },
+   {
+    "name": "Córdoba",
+    "region": "Córdoba",
+    "lat": -31.4201,
+    "lon": -64.1888
+   },
+   {
+    "name": "Salta",
+    "region": "Salta",
+    "lat": -24.7821,
+    "lon": -65.4232
+   },
+   {
+    "name": "Ushuaia",
+    "region": "Tierra del Fuego",
+    "lat": -54.8019,
+    "lon": -68.303
+   },
+   {
+    "name": "Puerto Iguazú",
+    "region": "Misiones",
+    "lat": -25.5972,
+    "lon": -54.5786
+   }
+  ],
+  "airports": [
+   {
+    "code": "EZE",
+    "name": "Aeropuerto Internacional Ministro Pistarini (Ezeiza)",
+    "city": "Buenos Aires"
+   },
+   {
+    "code": "AEP",
+    "name": "Aeroparque Jorge Newbery",
+    "city": "Buenos Aires"
+   },
+   {
+    "code": "MDZ",
+    "name": "Aeropuerto Internacional El Plumerillo",
+    "city": "Mendoza"
+   },
+   {
+    "code": "BRC",
+    "name": "Aeropuerto Internacional de Bariloche",
+    "city": "Bariloche"
+   }
+  ],
+  "emergency": [
+   {
+    "es": "Emergencias (policía, ambulancia, bomberos)",
+    "en": "Emergencies (police, ambulance, fire)",
+    "number": "911"
+   },
+   {
+    "es": "Emergencias médicas (SAME)",
+    "en": "Medical emergencies (SAME)",
+    "number": "107"
+   },
+   {
+    "es": "Bomberos",
+    "en": "Fire department",
+    "number": "100"
+   }
+  ],
+  "entry": null,
+  "entryNote": {
+   "es": "Argentina no tiene un formulario electrónico previo para turistas. Muchas nacionalidades entran sin visa; revisa los requisitos de tu país en el sitio oficial de Migraciones.",
+   "en": "Argentina has no electronic pre-arrival form for tourists. Many nationalities enter without a visa; check your country's requirements on the official Migraciones website.",
+   "url": "https://www.argentina.gob.ar/interior/migraciones"
+  },
+  "sources": [
+   {
+    "name": "Dirección Nacional de Migraciones",
+    "url": "https://www.argentina.gob.ar/interior/migraciones"
+   },
+   {
+    "name": "Banco Central de la República Argentina",
+    "url": "https://www.bcra.gob.ar"
+   },
+   {
+    "name": "Turismo — Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/turismo"
+   }
+  ],
+  "official": [
+   {
+    "name": "Banco Central (BCRA)",
+    "kind": "official",
+    "es": "Banco central de Argentina: publica las cotizaciones oficiales.",
+    "en": "Central bank of Argentina: publishes the official rates.",
+    "web": "https://www.bcra.gob.ar",
+    "search": "Banco Central de la República Argentina"
+   }
+  ]
+ },
+ {
+  "code": "CU",
+  "es": "Cuba",
+  "en": "Cuba",
+  "currency": "CUP",
+  "tz": "America/Havana",
+  "cities": [
+   {
+    "name": "La Habana",
+    "region": "La Habana",
+    "lat": 23.1136,
+    "lon": -82.3666
+   },
+   {
+    "name": "Varadero",
+    "region": "Matanzas",
+    "lat": 23.1394,
+    "lon": -81.2861
+   },
+   {
+    "name": "Trinidad",
+    "region": "Sancti Spíritus",
+    "lat": 21.8023,
+    "lon": -79.9844
+   },
+   {
+    "name": "Viñales",
+    "region": "Pinar del Río",
+    "lat": 22.6187,
+    "lon": -83.7066
+   },
+   {
+    "name": "Santiago de Cuba",
+    "region": "Santiago de Cuba",
+    "lat": 20.0247,
+    "lon": -75.8219
+   },
+   {
+    "name": "Cienfuegos",
+    "region": "Cienfuegos",
+    "lat": 22.1461,
+    "lon": -80.4356
+   }
+  ],
+  "airports": [
+   {
+    "code": "HAV",
+    "name": "Aeropuerto Internacional José Martí",
+    "city": "La Habana"
+   },
+   {
+    "code": "VRA",
+    "name": "Aeropuerto Internacional Juan Gualberto Gómez",
+    "city": "Varadero"
+   },
+   {
+    "code": "HOG",
+    "name": "Aeropuerto Internacional Frank País",
+    "city": "Holguín"
+   },
+   {
+    "code": "SCU",
+    "name": "Aeropuerto Internacional Antonio Maceo",
+    "city": "Santiago de Cuba"
+   }
+  ],
+  "emergency": [
+   {
+    "es": "Policía",
+    "en": "Police",
+    "number": "106"
+   },
+   {
+    "es": "Ambulancia",
+    "en": "Ambulance",
+    "number": "104"
+   },
+   {
+    "es": "Bomberos",
+    "en": "Fire department",
+    "number": "105"
+   }
+  ],
+  "entry": {
+   "name": "D'Viajeros",
+   "url": "https://dviajeros.mitrans.gob.cu",
+   "es": "Formulario obligatorio y gratuito para entrar a Cuba; genera un código QR que te piden al llegar. Algunas nacionalidades también necesitan visa electrónica (tarjeta turística).",
+   "en": "Mandatory, free form to enter Cuba; it generates a QR code you're asked for on arrival. Some nationalities also need an electronic visa (tourist card)."
+  },
+  "sources": [
+   {
+    "name": "D'Viajeros — Ministerio del Transporte",
+    "url": "https://dviajeros.mitrans.gob.cu"
+   },
+   {
+    "name": "Banco Central de Cuba",
+    "url": "https://www.bc.gob.cu"
+   }
+  ],
+  "official": [
+   {
+    "name": "Banco Central de Cuba",
+    "kind": "official",
+    "es": "Banco central de Cuba.",
+    "en": "Central bank of Cuba.",
+    "web": "https://www.bc.gob.cu",
+    "search": "Banco Central de Cuba"
+   }
+  ]
+ }
+]

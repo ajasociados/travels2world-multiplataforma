@@ -1,0 +1,9 @@
+Ficha de Google Play de Travels2World
+
+Política de privacidad (pegar en Play Console › Contenido de la app › Política de privacidad):
+https://www.ayjasociados.com/travels2world/privacidad.html
+El archivo está en Hostverge: public_html/travels2world/privacidad.html (copia local: politica-privacidad.html).
+
+Descripción corta: descripcion-corta.txt
+Descripción completa: descripcion-completa-es.txt / descripcion-completa-en.txt
+Archivo para subir: dist/Travels2World-1.0.0.aab
